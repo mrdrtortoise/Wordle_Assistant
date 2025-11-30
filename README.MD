@@ -1,0 +1,1 @@
+use this to solve new york times wordle problems easier
